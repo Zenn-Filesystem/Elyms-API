@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Hisperia Services Dashboard</title>
+  <link rel="stylesheet" href="/style.css"/>
+</head>
+<body>
+
+  <aside class="sidebar" id="sidebar">
+    <div class="logo">
+      <h2>SERVICES PANEL</h2>
+      <p>Hisperia Dashboard</p>
+    </div>
+
+    <nav>
+      <a href="/" onclick="event.preventDefault(); loadPage('dashboard')">🏠 Dashboard</a>
+      <a href="/api" onclick="event.preventDefault(); loadPage('api')">🚀 API Services</a>
+      <a href="/account" onclick="event.preventDefault(); loadPage('account')">👤 Account</a>
+    </nav>
+  </aside>
+
+  <div class="overlay" id="overlay" onclick="toggleSidebar()"></div>
+
+  <button class="menu-toggle" onclick="toggleSidebar()">☰</button>
+
+  <main class="main">
+    <header class="topbar">
+      <div>
+        <h1 id="page-title">Dashboard</h1>
+        <p id="page-subtitle">Hisperia Services</p>
+      </div>
+
+      <div class="profile">
+        <img src="https://i.pravatar.cc/100" alt="profile">
+      </div>
+    </header>
+
+    <div id="content"></div>
+  </main>
+
+  <script src="/script.js" defer></script>
+</body>
+</html>
