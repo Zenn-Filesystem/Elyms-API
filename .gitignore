@@ -1,0 +1,5 @@
+session/
+tmp/
+node_modules/
+.env
+settings.js
